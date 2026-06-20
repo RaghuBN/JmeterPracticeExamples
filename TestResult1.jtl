@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testResults version="1.2">
+<httpSample t="1218" it="0" lt="1200" ct="804" ts="1695739471215" s="true" lb="Home Page" rc="200" rm="OK" tn="Thread Group 1-1" dt="text" by="4757" sby="111" ng="5" na="5">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<httpSample t="1110" it="0" lt="1095" ct="553" ts="1695739471466" s="true" lb="Home Page" rc="200" rm="OK" tn="Thread Group 1-3" dt="text" by="4757" sby="111" ng="5" na="5">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<httpSample t="805" it="0" lt="790" ct="409" ts="1695739471838" s="true" lb="Home Page" rc="200" rm="OK" tn="Thread Group 1-5" dt="text" by="4757" sby="111" ng="5" na="5">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<httpSample t="367" it="0" lt="358" ct="0" ts="1695739472445" s="true" lb="Login Page" rc="200" rm="OK" tn="Thread Group 1-1" dt="text" by="4757" sby="111" ng="5" na="5">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<httpSample t="7147" it="0" lt="7138" ct="384" ts="1695739471636" s="true" lb="Home Page" rc="200" rm="OK" tn="Thread Group 1-4" dt="text" by="4757" sby="111" ng="5" na="5">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<httpSample t="424" it="0" lt="413" ct="0" ts="1695739478786" s="true" lb="Login Page" rc="200" rm="OK" tn="Thread Group 1-4" dt="text" by="4757" sby="111" ng="5" na="5">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<httpSample t="8836" it="0" lt="8834" ct="783" ts="1695739471243" s="true" lb="Home Page" rc="200" rm="OK" tn="Thread Group 1-2" dt="text" by="4757" sby="111" ng="5" na="5">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<httpSample t="8231" it="0" lt="8226" ct="0" ts="1695739472580" s="true" lb="Login Page" rc="200" rm="OK" tn="Thread Group 1-3" dt="text" by="4757" sby="111" ng="5" na="5">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<httpSample t="8006" it="0" lt="7998" ct="0" ts="1695739472813" s="true" lb="Registration Page" rc="200" rm="OK" tn="Thread Group 1-1" dt="text" by="4757" sby="111" ng="5" na="5">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<httpSample t="8685" it="0" lt="8683" ct="0" ts="1695739472645" s="true" lb="Login Page" rc="200" rm="OK" tn="Thread Group 1-5" dt="text" by="4757" sby="111" ng="4" na="4">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<httpSample t="970" it="0" lt="966" ct="0" ts="1695739480813" s="true" lb="Registration Page" rc="200" rm="OK" tn="Thread Group 1-3" dt="text" by="4757" sby="111" ng="4" na="4">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<httpSample t="6710" it="0" lt="6701" ct="0" ts="1695739479211" s="true" lb="Registration Page" rc="200" rm="OK" tn="Thread Group 1-4" dt="text" by="4757" sby="111" ng="3" na="3">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<httpSample t="6844" it="0" lt="6834" ct="0" ts="1695739480081" s="true" lb="Login Page" rc="200" rm="OK" tn="Thread Group 1-2" dt="text" by="4757" sby="111" ng="2" na="2">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<httpSample t="833" it="0" lt="829" ct="0" ts="1695739486926" s="true" lb="Registration Page" rc="200" rm="OK" tn="Thread Group 1-2" dt="text" by="4757" sby="111" ng="2" na="2">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+<httpSample t="7799" it="0" lt="7797" ct="0" ts="1695739481333" s="true" lb="Registration Page" rc="200" rm="OK" tn="Thread Group 1-5" dt="text" by="4757" sby="111" ng="1" na="1">
+  <java.net.URL>https://blazedemo.com/</java.net.URL>
+</httpSample>
+
+</testResults>

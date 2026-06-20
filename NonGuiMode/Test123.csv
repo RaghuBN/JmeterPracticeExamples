@@ -1,0 +1,251 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1781447109867,1014,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,121939,149,10,10,https://practicetestautomation.com/practice-test-login/,796,0,455
+1781447109572,1806,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,121941,149,10,10,https://practicetestautomation.com/practice-test-login/,1717,0,750
+1781447109669,1752,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,121943,149,10,10,https://practicetestautomation.com/practice-test-login/,1529,0,653
+1781447110889,669,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,123751,138,10,10,https://practicetestautomation.com/practice/,327,0,0
+1781447111559,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-7,text,false,,875,0,10,10,null,0,0,0
+1781447109769,1797,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,121935,149,10,10,https://practicetestautomation.com/practice-test-login/,1677,0,553
+1781447111378,368,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,123733,138,10,10,https://practicetestautomation.com/practice/,320,0,0
+1781447111746,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-4,text,false,,875,0,10,10,null,0,0,0
+1781447109968,1824,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,121939,149,10,10,https://practicetestautomation.com/practice-test-login/,1568,0,481
+1781447110164,1670,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,121943,149,10,10,https://practicetestautomation.com/practice-test-login/,1581,0,217
+1781447111422,464,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,123741,138,10,10,https://practicetestautomation.com/practice/,329,0,0
+1781447111887,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-5,text,false,,875,0,10,10,null,0,0,0
+1781447111560,458,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,198156,134,10,10,https://practicetestautomation.com/blog/,326,0,0
+1781447111747,377,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,198152,134,10,10,https://practicetestautomation.com/blog/,322,0,0
+1781447109420,2828,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,121939,149,10,10,https://practicetestautomation.com/practice-test-login/,2048,0,974
+1781447111567,789,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,123737,138,10,10,https://practicetestautomation.com/practice/,442,0,0
+1781447112357,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-6,text,false,,875,0,10,10,null,0,0,0
+1781447111888,565,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,198152,134,10,10,https://practicetestautomation.com/blog/,324,0,0
+1781447112124,337,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,138872,137,10,10,https://practicetestautomation.com/contact/,309,0,0
+1781447112018,567,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,138868,137,10,10,https://practicetestautomation.com/contact/,333,0,0
+1781447111792,879,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,123737,138,10,10,https://practicetestautomation.com/practice/,621,0,0
+1781447112672,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-8,text,false,,875,0,10,10,null,0,0,0
+1781447112461,334,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,121948,149,10,10,https://practicetestautomation.com/practice-test-login/,312,0,0
+1781447109478,3330,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,121940,149,10,10,https://practicetestautomation.com/practice-test-login/,2632,0,981
+1781447111834,1064,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,123735,138,10,10,https://practicetestautomation.com/practice/,1015,0,0
+1781447112899,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-10,text,false,,875,0,10,10,null,0,0,0
+1781447109420,3521,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,121944,149,10,10,https://practicetestautomation.com/practice-test-login/,3388,0,912
+1781447112454,574,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,138866,137,10,10,https://practicetestautomation.com/contact/,570,0,0
+1781447112359,768,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,198154,134,10,10,https://practicetestautomation.com/blog/,486,0,0
+1781447112796,339,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,123739,138,10,10,https://practicetestautomation.com/practice/,309,0,0
+1781447113136,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-4,text,false,,875,0,10,10,null,0,0,0
+1781447113028,351,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,121938,149,10,10,https://practicetestautomation.com/practice-test-login/,313,0,0
+1781447113136,362,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,198158,134,10,10,https://practicetestautomation.com/blog/,318,0,0
+1781447112900,645,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,198152,134,10,10,https://practicetestautomation.com/blog/,490,0,0
+1781447112586,1006,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,121943,149,10,10,https://practicetestautomation.com/practice-test-login/,459,0,0
+1781447112941,653,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,123735,138,10,10,https://practicetestautomation.com/practice/,497,0,0
+1781447113595,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-2,text,false,,875,0,10,10,null,0,0,0
+1781447113379,350,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,123739,138,10,10,https://practicetestautomation.com/practice/,315,0,0
+1781447113730,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-5,text,false,,875,0,10,10,null,0,0,0
+1781447113127,623,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,138870,137,10,10,https://practicetestautomation.com/contact/,479,0,0
+1781447113499,337,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,138868,137,10,10,https://practicetestautomation.com/contact/,311,0,0
+1781447110063,3810,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,121943,149,10,10,https://practicetestautomation.com/practice-test-login/,3194,0,353
+1781447113592,574,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,123751,138,10,10,https://practicetestautomation.com/practice/,442,0,0
+1781447114166,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-7,text,false,,875,0,10,10,null,0,0,0
+1781447113837,339,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,121938,149,10,10,https://practicetestautomation.com/practice-test-login/,312,0,0
+1781447113730,448,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,198154,134,10,10,https://practicetestautomation.com/blog/,424,0,0
+1781447112248,1970,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,123735,138,10,10,https://practicetestautomation.com/practice/,568,0,0
+1781447114219,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-1,text,false,,875,0,10,10,null,0,0,0
+1781447113751,595,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,121942,149,10,10,https://practicetestautomation.com/practice-test-login/,355,0,0
+1781447112809,1564,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,123747,138,10,10,https://practicetestautomation.com/practice/,539,0,0
+1781447114373,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-3,text,false,,875,0,10,10,null,0,0,0
+1781447112672,1808,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,198146,134,10,10,https://practicetestautomation.com/blog/,708,0,0
+1781447114176,327,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,123737,138,10,10,https://practicetestautomation.com/practice/,305,0,0
+1781447114503,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-4,text,false,,875,0,10,10,null,0,0,0
+1781447114179,348,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,138870,137,10,10,https://practicetestautomation.com/contact/,319,0,0
+1781447113595,967,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,198156,134,10,10,https://practicetestautomation.com/blog/,805,0,0
+1781447113545,1170,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,138862,137,10,10,https://practicetestautomation.com/contact/,1168,0,0
+1781447114167,568,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,198152,134,10,10,https://practicetestautomation.com/blog/,328,0,0
+1781447114527,322,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,121942,149,10,10,https://practicetestautomation.com/practice-test-login/,299,0,0
+1781447114504,360,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,198146,134,10,10,https://practicetestautomation.com/blog/,316,0,0
+1781447114346,606,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,123739,138,10,10,https://practicetestautomation.com/practice/,477,0,0
+1781447114953,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-6,text,false,,875,0,10,10,null,0,0,0
+1781447113874,1093,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,123739,138,10,10,https://practicetestautomation.com/practice/,863,0,0
+1781447114967,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-9,text,false,,875,0,10,10,null,0,0,0
+1781447114563,550,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,138862,137,10,10,https://practicetestautomation.com/contact/,506,0,0
+1781447114850,343,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,123734,138,10,10,https://practicetestautomation.com/practice/,321,0,0
+1781447115193,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-5,text,false,,875,0,10,10,null,0,0,0
+1781447114864,336,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,138874,137,10,10,https://practicetestautomation.com/contact/,310,0,0
+1781447114716,695,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,121940,149,10,10,https://practicetestautomation.com/practice-test-login/,663,0,0
+1781447114219,1308,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,198158,134,10,10,https://practicetestautomation.com/blog/,657,0,0
+1781447114481,1203,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,138864,137,10,10,https://practicetestautomation.com/contact/,523,0,0
+1781447115194,659,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,198156,134,10,10,https://practicetestautomation.com/blog/,544,0,0
+1781447114953,919,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,198148,134,10,10,https://practicetestautomation.com/blog/,622,0,0
+1781447115113,828,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,121944,149,10,10,https://practicetestautomation.com/practice-test-login/,795,0,0
+1781447115200,773,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,121938,149,10,10,https://practicetestautomation.com/practice-test-login/,741,0,0
+1781447115412,798,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,123735,138,10,10,https://practicetestautomation.com/practice/,767,0,0
+1781447116210,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-10,text,false,,875,0,10,10,null,0,0,0
+1781447114735,1505,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,138858,137,10,10,https://practicetestautomation.com/contact/,436,0,0
+1781447115974,333,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,123735,138,10,10,https://practicetestautomation.com/practice/,308,0,0
+1781447116307,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-4,text,false,,875,0,10,10,null,0,0,0
+1781447114374,1973,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,198162,134,10,10,https://practicetestautomation.com/blog/,860,0,0
+1781447115853,499,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,138866,137,10,10,https://practicetestautomation.com/contact/,323,0,0
+1781447114968,1481,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,198161,134,10,10,https://practicetestautomation.com/blog/,616,0,0
+1781447115942,599,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,123735,138,10,10,https://practicetestautomation.com/practice/,555,0,0
+1781447116541,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-2,text,false,,875,0,10,10,null,0,0,0
+1781447115873,683,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,138878,137,10,10,https://practicetestautomation.com/contact/,343,0,0
+1781447115527,1094,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,138862,137,10,10,https://practicetestautomation.com/contact/,596,0,0
+1781447116308,348,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,198152,134,10,10,https://practicetestautomation.com/blog/,313,0,0
+1781447116240,449,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,121944,149,10,10,https://practicetestautomation.com/practice-test-login/,323,0,0
+1781447116352,364,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,121940,149,10,10,https://practicetestautomation.com/practice-test-login/,298,0,0
+1781447116211,543,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,198162,134,10,10,https://practicetestautomation.com/blog/,474,0,0
+1781447116656,332,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,138858,137,10,10,https://practicetestautomation.com/contact/,308,0,0
+1781447116542,544,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,198152,134,10,10,https://practicetestautomation.com/blog/,488,0,0
+1781447116689,520,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,123737,138,10,10,https://practicetestautomation.com/practice/,462,0,0
+1781447115684,1525,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,121948,149,10,10,https://practicetestautomation.com/practice-test-login/,670,0,0
+1781447117209,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-7,text,false,,875,0,10,10,null,0,0,0
+1781447116716,495,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,123737,138,10,10,https://practicetestautomation.com/practice/,324,0,0
+1781447117211,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-5,text,false,,875,0,10,10,null,0,0,0
+1781447116755,505,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,138862,137,10,10,https://practicetestautomation.com/contact/,458,0,0
+1781447116557,749,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,121944,149,10,10,https://practicetestautomation.com/practice-test-login/,605,0,0
+1781447116989,328,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,121938,149,10,10,https://practicetestautomation.com/practice-test-login/,310,0,0
+1781447116621,969,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,121938,149,10,10,https://practicetestautomation.com/practice-test-login/,640,0,0
+1781447117087,534,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,138868,137,10,10,https://practicetestautomation.com/contact/,487,0,0
+1781447117317,332,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,123737,138,10,10,https://practicetestautomation.com/practice/,313,0,0
+1781447117649,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-4,text,false,,875,0,10,10,null,0,0,0
+1781447117261,501,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,121946,149,10,10,https://practicetestautomation.com/practice-test-login/,469,0,0
+1781447117211,551,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,198150,134,10,10,https://practicetestautomation.com/blog/,444,0,0
+1781447116449,1347,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,138858,137,10,10,https://practicetestautomation.com/contact/,895,0,0
+1781447117210,594,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,198156,134,10,10,https://practicetestautomation.com/blog/,339,0,0
+1781447116348,1525,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,138864,137,10,10,https://practicetestautomation.com/contact/,577,0,0
+1781447117650,356,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,198154,134,10,10,https://practicetestautomation.com/blog/,326,0,0
+1781447117307,719,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,123739,138,10,10,https://practicetestautomation.com/practice/,332,0,0
+1781447118027,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-6,text,false,,875,0,10,10,null,0,0,0
+1781447117762,501,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,138860,137,10,10,https://practicetestautomation.com/contact/,442,0,0
+1781447117805,488,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,138858,137,10,10,https://practicetestautomation.com/contact/,458,0,0
+1781447118007,339,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-4,text,true,,138868,137,10,10,https://practicetestautomation.com/contact/,309,0,0
+1781447117762,818,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,123741,138,9,9,https://practicetestautomation.com/practice/,781,0,0
+1781447118580,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-10,text,false,,875,0,9,9,null,0,0,0
+1781447117622,968,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,121942,149,9,9,https://practicetestautomation.com/practice-test-login/,926,0,0
+1781447118264,511,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,121940,149,9,9,https://practicetestautomation.com/practice-test-login/,433,0,0
+1781447118294,556,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,121942,149,9,9,https://practicetestautomation.com/practice-test-login/,334,0,0
+1781447117591,1310,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,123735,138,9,9,https://practicetestautomation.com/practice/,911,0,0
+1781447118901,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-1,text,false,,875,0,9,9,null,0,0,0
+1781447117210,1786,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,123735,138,9,9,https://practicetestautomation.com/practice/,1240,0,0
+1781447118996,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-8,text,false,,875,0,9,9,null,0,0,0
+1781447117797,1241,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,121940,149,9,9,https://practicetestautomation.com/practice-test-login/,884,0,0
+1781447118028,1089,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,198154,134,9,9,https://practicetestautomation.com/blog/,372,0,0
+1781447118775,402,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,123735,138,9,9,https://practicetestautomation.com/practice/,328,0,0
+1781447119178,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-5,text,false,,875,0,9,9,null,0,0,0
+1781447118590,616,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,123740,138,9,9,https://practicetestautomation.com/practice/,568,0,0
+1781447119206,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-2,text,false,,875,0,9,9,null,0,0,0
+1781447118581,643,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,198146,134,9,9,https://practicetestautomation.com/blog/,577,0,0
+1781447118850,625,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,123731,138,9,9,https://practicetestautomation.com/practice/,434,0,0
+1781447119475,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-7,text,false,,875,0,9,9,null,0,0,0
+1781447119179,466,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,198160,134,9,9,https://practicetestautomation.com/blog/,321,0,0
+1781447117874,1831,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,121940,149,9,9,https://practicetestautomation.com/practice-test-login/,1464,0,0
+1781447119206,580,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,198150,134,9,9,https://practicetestautomation.com/blog/,509,0,0
+1781447119117,790,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,138864,137,9,9,https://practicetestautomation.com/contact/,371,0,0
+1781447119038,1049,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,123739,138,9,9,https://practicetestautomation.com/practice/,615,0,0
+1781447120087,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-9,text,false,,875,0,9,9,null,0,0,0
+1781447119646,514,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-5,text,true,,138862,137,9,9,https://practicetestautomation.com/contact/,325,0,0
+1781447119224,1001,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,138868,137,8,8,https://practicetestautomation.com/contact/,968,0,0
+1781447119476,852,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,198158,134,8,8,https://practicetestautomation.com/blog/,336,0,0
+1781447118902,1562,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,198154,134,8,8,https://practicetestautomation.com/blog/,460,0,0
+1781447119786,747,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,138866,137,8,8,https://practicetestautomation.com/contact/,703,0,0
+1781447119908,798,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,121938,149,8,8,https://practicetestautomation.com/practice-test-login/,367,0,0
+1781447120328,469,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,138868,137,8,8,https://practicetestautomation.com/contact/,287,0,0
+1781447119706,1442,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,123739,138,8,8,https://practicetestautomation.com/practice/,846,0,0
+1781447121148,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-3,text,false,,875,0,8,8,null,0,0,0
+1781447120797,548,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,121936,149,8,8,https://practicetestautomation.com/practice-test-login/,461,0,0
+1781447120706,806,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,123741,138,8,8,https://practicetestautomation.com/practice/,790,0,0
+1781447121512,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-6,text,false,,875,0,8,8,null,0,0,0
+1781447120226,1334,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,121941,149,8,8,https://practicetestautomation.com/practice-test-login/,1305,0,0
+1781447120534,1044,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,121942,149,8,8,https://practicetestautomation.com/practice-test-login/,1002,0,0
+1781447120464,1173,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,138870,137,8,8,https://practicetestautomation.com/contact/,594,0,0
+1781447120088,1841,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,198150,134,8,8,https://practicetestautomation.com/blog/,1192,0,0
+1781447118997,2954,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,198152,134,8,8,https://practicetestautomation.com/blog/,731,0,0
+1781447121345,619,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,123743,138,8,8,https://practicetestautomation.com/practice/,465,0,0
+1781447121965,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-7,text,false,,875,0,8,8,null,0,0,0
+1781447121560,457,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,123729,138,8,8,https://practicetestautomation.com/practice/,417,0,0
+1781447122017,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-10,text,false,,875,0,8,8,null,0,0,0
+1781447121579,474,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,123737,138,8,8,https://practicetestautomation.com/practice/,432,0,0
+1781447122053,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-2,text,false,,875,0,8,8,null,0,0,0
+1781447121513,824,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,198154,134,8,8,https://practicetestautomation.com/blog/,371,0,0
+1781447122017,517,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,198150,134,8,8,https://practicetestautomation.com/blog/,460,0,0
+1781447121637,1001,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,121950,149,8,8,https://practicetestautomation.com/practice-test-login/,491,0,0
+1781447121965,817,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,198156,134,8,8,https://practicetestautomation.com/blog/,338,0,0
+1781447122338,652,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,138864,137,8,8,https://practicetestautomation.com/contact/,478,0,0
+1781447121930,1308,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,138870,137,8,8,https://practicetestautomation.com/contact/,1121,0,0
+1781447121149,2109,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,198164,134,8,8,https://practicetestautomation.com/blog/,824,0,0
+1781447121952,1424,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,138860,137,8,8,https://practicetestautomation.com/contact/,942,0,0
+1781447122782,595,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-7,text,true,,138866,137,8,8,https://practicetestautomation.com/contact/,346,0,0
+1781447122638,987,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,123739,138,7,7,https://practicetestautomation.com/practice/,468,0,0
+1781447123625,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-1,text,false,,875,0,7,7,null,0,0,0
+1781447122991,824,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,121936,149,7,7,https://practicetestautomation.com/practice-test-login/,509,0,0
+1781447122534,2251,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,138861,137,7,7,https://practicetestautomation.com/contact/,2247,0,0
+1781447123377,1415,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,121942,149,7,7,https://practicetestautomation.com/practice-test-login/,557,0,0
+1781447123816,1208,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,123739,138,7,7,https://practicetestautomation.com/practice/,359,0,0
+1781447125025,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-6,text,false,,875,0,7,7,null,0,0,0
+1781447122053,2986,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,198153,134,7,7,https://practicetestautomation.com/blog/,2728,0,0
+1781447123258,1834,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,138860,137,7,7,https://practicetestautomation.com/contact/,1134,0,0
+1781447124785,554,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,121940,149,7,7,https://practicetestautomation.com/practice-test-login/,516,0,0
+1781447123626,1897,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,198150,134,7,7,https://practicetestautomation.com/blog/,1246,0,0
+1781447125039,559,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,138862,137,7,7,https://practicetestautomation.com/contact/,521,0,0
+1781447125339,506,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,123733,138,7,7,https://practicetestautomation.com/practice/,476,0,0
+1781447125846,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-10,text,false,,875,0,7,7,null,0,0,0
+1781447124793,1287,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,123739,138,7,7,https://practicetestautomation.com/practice/,529,0,0
+1781447126080,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-8,text,false,,875,0,7,7,null,0,0,0
+1781447125598,557,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,121940,149,7,7,https://practicetestautomation.com/practice-test-login/,527,0,0
+1781447125025,1135,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,198152,134,7,7,https://practicetestautomation.com/blog/,508,0,0
+1781447125847,577,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,198156,134,7,7,https://practicetestautomation.com/blog/,505,0,0
+1781447125524,1191,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,138862,137,7,7,https://practicetestautomation.com/contact/,810,0,0
+1781447125092,1683,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,121938,149,7,7,https://practicetestautomation.com/practice-test-login/,734,0,0
+1781447123239,3575,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,121941,149,7,7,https://practicetestautomation.com/practice-test-login/,2171,0,0
+1781447126160,1358,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-6,text,true,,138868,137,7,7,https://practicetestautomation.com/contact/,492,0,0
+1781447126425,1128,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-10,text,true,,138864,137,6,6,https://practicetestautomation.com/contact/,1092,0,0
+1781447126155,1419,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,123738,138,5,5,https://practicetestautomation.com/practice/,1418,0,0
+1781447127575,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-2,text,false,,875,0,5,5,null,0,0,0
+1781447126716,863,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,121936,149,5,5,https://practicetestautomation.com/practice-test-login/,483,0,0
+1781447126081,2039,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,198159,134,5,5,https://practicetestautomation.com/blog/,528,0,0
+1781447126815,1385,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,123737,138,5,5,https://practicetestautomation.com/practice/,805,0,0
+1781447128201,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-9,text,false,,875,0,5,5,null,0,0,0
+1781447127575,847,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,198156,134,5,5,https://practicetestautomation.com/blog/,773,0,0
+1781447126776,1734,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,123741,138,5,5,https://practicetestautomation.com/practice/,1110,0,0
+1781447128511,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-3,text,false,,875,0,5,5,null,0,0,0
+1781447127579,1036,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,123737,138,5,5,https://practicetestautomation.com/practice/,594,0,0
+1781447128615,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-1,text,false,,875,0,5,5,null,0,0,0
+1781447128422,920,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-2,text,true,,138864,137,5,5,https://practicetestautomation.com/contact/,883,0,0
+1781447128616,1212,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,198160,134,4,4,https://practicetestautomation.com/blog/,676,0,0
+1781447128120,1766,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,138868,137,4,4,https://practicetestautomation.com/contact/,1111,0,0
+1781447128201,1724,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,198166,134,4,4,https://practicetestautomation.com/blog/,1085,0,0
+1781447129829,1130,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,138866,137,4,4,https://practicetestautomation.com/contact/,1010,0,0
+1781447129925,1098,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,138860,137,4,4,https://practicetestautomation.com/contact/,863,0,0
+1781447128511,2606,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,198156,134,4,4,https://practicetestautomation.com/blog/,801,0,0
+1781447129886,1385,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,121934,149,4,4,https://practicetestautomation.com/practice-test-login/,896,0,0
+1781447131024,1038,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,121946,149,4,4,https://practicetestautomation.com/practice-test-login/,610,0,0
+1781447131271,1535,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,123743,138,4,4,https://practicetestautomation.com/practice/,827,0,0
+1781447132806,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-8,text,false,,875,0,4,4,null,0,0,0
+1781447130963,1853,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,121946,149,4,4,https://practicetestautomation.com/practice-test-login/,464,0,0
+1781447131117,2000,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,138866,137,4,4,https://practicetestautomation.com/contact/,904,0,0
+1781447132816,959,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,123733,138,4,4,https://practicetestautomation.com/practice/,459,0,0
+1781447133776,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-1,text,false,,875,0,4,4,null,0,0,0
+1781447132062,2686,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,123739,138,4,4,https://practicetestautomation.com/practice/,1169,0,0
+1781447134749,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-9,text,false,,875,0,4,4,null,0,0,0
+1781447132807,1960,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,198150,134,4,4,https://practicetestautomation.com/blog/,1125,0,0
+1781447133776,1349,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,198155,134,4,4,https://practicetestautomation.com/blog/,736,0,0
+1781447133118,2169,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,121946,149,4,4,https://practicetestautomation.com/practice-test-login/,731,0,0
+1781447135125,1249,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-1,text,true,,138872,137,4,4,https://practicetestautomation.com/contact/,593,0,0
+1781447134749,1902,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,198150,134,3,3,https://practicetestautomation.com/blog/,1163,0,0
+1781447134768,2383,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,138866,137,3,3,https://practicetestautomation.com/contact/,542,0,0
+1781447135287,2484,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,123737,138,3,3,https://practicetestautomation.com/practice/,1135,0,0
+1781447137771,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-3,text,false,,875,0,3,3,null,0,0,0
+1781447136652,1411,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,138862,137,3,3,https://practicetestautomation.com/contact/,1158,0,0
+1781447137151,1423,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,121943,149,3,3,https://practicetestautomation.com/practice-test-login/,796,0,0
+1781447138064,2244,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,121944,149,3,3,https://practicetestautomation.com/practice-test-login/,1802,0,0
+1781447138575,1945,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,123737,138,3,3,https://practicetestautomation.com/practice/,926,0,0
+1781447140521,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-8,text,false,,875,0,3,3,null,0,0,0
+1781447140309,1108,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,123737,138,3,3,https://practicetestautomation.com/practice/,893,0,0
+1781447141418,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-9,text,false,,875,0,3,3,null,0,0,0
+1781447137771,4169,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,198149,134,3,3,https://practicetestautomation.com/blog/,874,0,0
+1781447140521,2035,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,198150,134,3,3,https://practicetestautomation.com/blog/,777,0,0
+1781447141418,2368,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,198152,134,3,3,https://practicetestautomation.com/blog/,890,0,0
+1781447142556,1899,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-8,text,true,,138868,137,3,3,https://practicetestautomation.com/contact/,961,0,0
+1781447141940,2626,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,138858,137,2,2,https://practicetestautomation.com/contact/,803,0,0
+1781447143787,1339,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-9,text,true,,138866,137,2,2,https://practicetestautomation.com/contact/,639,0,0
+1781447144566,2034,Practice-test-login -HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,121942,149,1,1,https://practicetestautomation.com/practice-test-login/,1249,0,0
+1781447146601,2495,Practice - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,123736,138,1,1,https://practicetestautomation.com/practice/,1184,0,0
+1781447149096,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: Illegal character found in host: '/',PerformanceTestingJenkinsCICD 1-3,text,false,,875,0,1,1,null,0,0,0
+1781447149097,2362,Blog - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,198152,134,1,1,https://practicetestautomation.com/blog/,852,0,0
+1781447151460,3077,Contact - HTTP Request,200,OK,PerformanceTestingJenkinsCICD 1-3,text,true,,138869,137,1,1,https://practicetestautomation.com/contact/,614,0,0

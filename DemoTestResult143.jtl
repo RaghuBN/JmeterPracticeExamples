@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testResults version="1.2">
+<httpSample t="2153" it="0" lt="2014" ct="1760" ts="1695809714831" s="true" lb="HTTP Request - unit-conversion Page 1" rc="200" rm="OK" tn="Project Test Case 1 1-5" dt="text" by="24807" sby="288" ng="5" na="5">
+  <httpSample t="2014" it="0" lt="2014" ct="1760" ts="1695809714831" s="true" lb="HTTP Request - unit-conversion Page 1-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-5" dt="text" by="403" sby="142" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="138" it="0" lt="135" ct="82" ts="1695809716846" s="true" lb="HTTP Request - unit-conversion Page 1-1" rc="200" rm="OK" tn="Project Test Case 1 1-5" dt="text" by="24404" sby="146" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+</httpSample>
+<httpSample t="2739" it="0" lt="2556" ct="2299" ts="1695809714270" s="true" lb="HTTP Request - unit-conversion Page 1" rc="200" rm="OK" tn="Project Test Case 1 1-1" dt="text" by="24807" sby="288" ng="5" na="5">
+  <httpSample t="2563" it="0" lt="2556" ct="2299" ts="1695809714270" s="true" lb="HTTP Request - unit-conversion Page 1-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-1" dt="text" by="403" sby="142" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="167" it="0" lt="166" ct="131" ts="1695809716842" s="true" lb="HTTP Request - unit-conversion Page 1-1" rc="200" rm="OK" tn="Project Test Case 1 1-1" dt="text" by="24404" sby="146" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+</httpSample>
+<httpSample t="2718" it="0" lt="2555" ct="2302" ts="1695809714282" s="true" lb="HTTP Request - unit-conversion Page 1" rc="200" rm="OK" tn="Project Test Case 1 1-3" dt="text" by="24807" sby="288" ng="5" na="5">
+  <httpSample t="2555" it="0" lt="2555" ct="2302" ts="1695809714282" s="true" lb="HTTP Request - unit-conversion Page 1-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-3" dt="text" by="403" sby="142" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="160" it="0" lt="138" ct="89" ts="1695809716840" s="true" lb="HTTP Request - unit-conversion Page 1-1" rc="200" rm="OK" tn="Project Test Case 1 1-3" dt="text" by="24404" sby="146" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+</httpSample>
+<httpSample t="2514" it="0" lt="2342" ct="2097" ts="1695809714486" s="true" lb="HTTP Request - unit-conversion Page 1" rc="200" rm="OK" tn="Project Test Case 1 1-4" dt="text" by="24807" sby="288" ng="5" na="5">
+  <httpSample t="2348" it="0" lt="2342" ct="2097" ts="1695809714486" s="true" lb="HTTP Request - unit-conversion Page 1-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-4" dt="text" by="403" sby="142" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="163" it="0" lt="161" ct="93" ts="1695809716837" s="true" lb="HTTP Request - unit-conversion Page 1-1" rc="200" rm="OK" tn="Project Test Case 1 1-4" dt="text" by="24404" sby="146" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+</httpSample>
+<httpSample t="2731" it="0" lt="2571" ct="2317" ts="1695809714266" s="true" lb="HTTP Request - unit-conversion Page 1" rc="200" rm="OK" tn="Project Test Case 1 1-2" dt="text" by="24807" sby="288" ng="5" na="5">
+  <httpSample t="2571" it="0" lt="2571" ct="2317" ts="1695809714266" s="true" lb="HTTP Request - unit-conversion Page 1-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-2" dt="text" by="403" sby="142" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="155" it="0" lt="153" ct="74" ts="1695809716842" s="true" lb="HTTP Request - unit-conversion Page 1-1" rc="200" rm="OK" tn="Project Test Case 1 1-2" dt="text" by="24404" sby="146" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1150" it="0" lt="1035" ct="789" ts="1695809722044" s="true" lb="HTTP Request - Formulas Page 2" rc="200" rm="OK" tn="Project Test Case 1 1-2" dt="text" by="26156" sby="274" ng="5" na="5">
+  <httpSample t="1035" it="0" lt="1035" ct="789" ts="1695809722044" s="true" lb="HTTP Request - Formulas Page 2-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-2" dt="text" by="396" sby="135" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="114" it="0" lt="113" ct="91" ts="1695809723080" s="true" lb="HTTP Request - Formulas Page 2-1" rc="200" rm="OK" tn="Project Test Case 1 1-2" dt="text" by="25760" sby="139" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1157" it="0" lt="1064" ct="802" ts="1695809722044" s="true" lb="HTTP Request - Formulas Page 2" rc="200" rm="OK" tn="Project Test Case 1 1-5" dt="text" by="26156" sby="274" ng="5" na="5">
+  <httpSample t="1064" it="0" lt="1064" ct="802" ts="1695809722044" s="true" lb="HTTP Request - Formulas Page 2-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-5" dt="text" by="396" sby="135" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="93" it="0" lt="92" ct="63" ts="1695809723108" s="true" lb="HTTP Request - Formulas Page 2-1" rc="200" rm="OK" tn="Project Test Case 1 1-5" dt="text" by="25760" sby="139" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1163" it="0" lt="1063" ct="806" ts="1695809722045" s="true" lb="HTTP Request - Formulas Page 2" rc="200" rm="OK" tn="Project Test Case 1 1-3" dt="text" by="26156" sby="274" ng="5" na="5">
+  <httpSample t="1063" it="0" lt="1063" ct="806" ts="1695809722045" s="true" lb="HTTP Request - Formulas Page 2-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-3" dt="text" by="396" sby="135" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="100" it="0" lt="99" ct="76" ts="1695809723108" s="true" lb="HTTP Request - Formulas Page 2-1" rc="200" rm="OK" tn="Project Test Case 1 1-3" dt="text" by="25760" sby="139" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1170" it="0" lt="1084" ct="829" ts="1695809722043" s="true" lb="HTTP Request - Formulas Page 2" rc="200" rm="OK" tn="Project Test Case 1 1-1" dt="text" by="26156" sby="274" ng="5" na="5">
+  <httpSample t="1084" it="0" lt="1084" ct="829" ts="1695809722043" s="true" lb="HTTP Request - Formulas Page 2-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-1" dt="text" by="396" sby="135" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="86" it="0" lt="85" ct="65" ts="1695809723127" s="true" lb="HTTP Request - Formulas Page 2-1" rc="200" rm="OK" tn="Project Test Case 1 1-1" dt="text" by="25760" sby="139" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1186" it="0" lt="1048" ct="797" ts="1695809722044" s="true" lb="HTTP Request - Formulas Page 2" rc="200" rm="OK" tn="Project Test Case 1 1-4" dt="text" by="26156" sby="274" ng="5" na="5">
+  <httpSample t="1067" it="0" lt="1048" ct="797" ts="1695809722044" s="true" lb="HTTP Request - Formulas Page 2-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-4" dt="text" by="396" sby="135" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="118" it="0" lt="117" ct="91" ts="1695809723112" s="true" lb="HTTP Request - Formulas Page 2-1" rc="200" rm="OK" tn="Project Test Case 1 1-4" dt="text" by="25760" sby="139" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1092" it="0" lt="1003" ct="757" ts="1695809728219" s="true" lb="HTTP Request - Currency-Converter Page 3" rc="200" rm="OK" tn="Project Test Case 1 1-3" dt="text" by="22804" sby="294" ng="5" na="5">
+  <httpSample t="1003" it="0" lt="1003" ct="757" ts="1695809728219" s="true" lb="HTTP Request - Currency-Converter Page 3-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-3" dt="text" by="406" sby="145" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="88" it="0" lt="87" ct="68" ts="1695809729223" s="true" lb="HTTP Request - Currency-Converter Page 3-1" rc="200" rm="OK" tn="Project Test Case 1 1-3" dt="text" by="22398" sby="149" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1175" it="0" lt="1070" ct="816" ts="1695809728236" s="true" lb="HTTP Request - Currency-Converter Page 3" rc="200" rm="OK" tn="Project Test Case 1 1-1" dt="text" by="22804" sby="294" ng="4" na="4">
+  <httpSample t="1070" it="0" lt="1070" ct="816" ts="1695809728236" s="true" lb="HTTP Request - Currency-Converter Page 3-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-1" dt="text" by="406" sby="145" ng="4" na="4">
+    <java.net.URL>https://easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="99" it="0" lt="99" ct="63" ts="1695809729312" s="true" lb="HTTP Request - Currency-Converter Page 3-1" rc="200" rm="OK" tn="Project Test Case 1 1-1" dt="text" by="22398" sby="149" ng="4" na="4">
+    <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1210" it="0" lt="1102" ct="845" ts="1695809728204" s="true" lb="HTTP Request - Currency-Converter Page 3" rc="200" rm="OK" tn="Project Test Case 1 1-5" dt="text" by="22804" sby="294" ng="4" na="4">
+  <httpSample t="1102" it="0" lt="1102" ct="845" ts="1695809728204" s="true" lb="HTTP Request - Currency-Converter Page 3-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-5" dt="text" by="406" sby="145" ng="4" na="4">
+    <java.net.URL>https://easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="107" it="0" lt="105" ct="68" ts="1695809729307" s="true" lb="HTTP Request - Currency-Converter Page 3-1" rc="200" rm="OK" tn="Project Test Case 1 1-5" dt="text" by="22398" sby="149" ng="4" na="4">
+    <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1190" it="0" lt="1104" ct="835" ts="1695809728236" s="true" lb="HTTP Request - Currency-Converter Page 3" rc="200" rm="OK" tn="Project Test Case 1 1-4" dt="text" by="22804" sby="294" ng="2" na="2">
+  <httpSample t="1104" it="0" lt="1104" ct="835" ts="1695809728236" s="true" lb="HTTP Request - Currency-Converter Page 3-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-4" dt="text" by="406" sby="145" ng="2" na="2">
+    <java.net.URL>https://easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="84" it="0" lt="84" ct="51" ts="1695809729342" s="true" lb="HTTP Request - Currency-Converter Page 3-1" rc="200" rm="OK" tn="Project Test Case 1 1-4" dt="text" by="22398" sby="149" ng="2" na="2">
+    <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+</httpSample>
+<httpSample t="21342" it="0" lt="21245" ct="21200" ts="1695809728204" s="true" lb="HTTP Request - Currency-Converter Page 3" rc="200" rm="OK" tn="Project Test Case 1 1-2" dt="text" by="22804" sby="294" ng="1" na="1">
+  <httpSample t="21245" it="0" lt="21245" ct="21200" ts="1695809728204" s="true" lb="HTTP Request - Currency-Converter Page 3-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-2" dt="text" by="406" sby="145" ng="1" na="1">
+    <java.net.URL>https://easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="97" it="0" lt="96" ct="71" ts="1695809749449" s="true" lb="HTTP Request - Currency-Converter Page 3-1" rc="200" rm="OK" tn="Project Test Case 1 1-2" dt="text" by="22398" sby="149" ng="1" na="1">
+    <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+</httpSample>
+
+<httpSample t="2494" it="0" lt="2336" ct="2065" ts="1695810100472" s="true" lb="HTTP Request - unit-conversion Page 1" rc="200" rm="OK" tn="Project Test Case 1 1-3" dt="text" by="24807" sby="288" ng="5" na="5">
+  <httpSample t="2342" it="0" lt="2336" ct="2065" ts="1695810100472" s="true" lb="HTTP Request - unit-conversion Page 1-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-3" dt="text" by="403" sby="142" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="148" it="0" lt="133" ct="99" ts="1695810102818" s="true" lb="HTTP Request - unit-conversion Page 1-1" rc="200" rm="OK" tn="Project Test Case 1 1-3" dt="text" by="24404" sby="146" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+</httpSample>
+<httpSample t="2320" it="0" lt="2140" ct="1873" ts="1695810100667" s="true" lb="HTTP Request - unit-conversion Page 1" rc="200" rm="OK" tn="Project Test Case 1 1-4" dt="text" by="24807" sby="288" ng="5" na="5">
+  <httpSample t="2147" it="0" lt="2140" ct="1873" ts="1695810100667" s="true" lb="HTTP Request - unit-conversion Page 1-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-4" dt="text" by="403" sby="142" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="169" it="0" lt="166" ct="102" ts="1695810102818" s="true" lb="HTTP Request - unit-conversion Page 1-1" rc="200" rm="OK" tn="Project Test Case 1 1-4" dt="text" by="24404" sby="146" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+</httpSample>
+<httpSample t="2121" it="0" lt="1946" ct="1678" ts="1695810100861" s="true" lb="HTTP Request - unit-conversion Page 1" rc="200" rm="OK" tn="Project Test Case 1 1-5" dt="text" by="24807" sby="288" ng="5" na="5">
+  <httpSample t="1953" it="0" lt="1946" ct="1678" ts="1695810100861" s="true" lb="HTTP Request - unit-conversion Page 1-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-5" dt="text" by="403" sby="142" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="159" it="0" lt="121" ct="86" ts="1695810102823" s="true" lb="HTTP Request - unit-conversion Page 1-1" rc="200" rm="OK" tn="Project Test Case 1 1-5" dt="text" by="24404" sby="146" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+</httpSample>
+<httpSample t="2592" it="0" lt="2419" ct="2149" ts="1695810100388" s="true" lb="HTTP Request - unit-conversion Page 1" rc="200" rm="OK" tn="Project Test Case 1 1-2" dt="text" by="24807" sby="288" ng="5" na="5">
+  <httpSample t="2426" it="0" lt="2419" ct="2149" ts="1695810100388" s="true" lb="HTTP Request - unit-conversion Page 1-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-2" dt="text" by="403" sby="142" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="157" it="0" lt="154" ct="112" ts="1695810102823" s="true" lb="HTTP Request - unit-conversion Page 1-1" rc="200" rm="OK" tn="Project Test Case 1 1-2" dt="text" by="24404" sby="146" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+</httpSample>
+<httpSample t="2586" it="0" lt="2417" ct="2147" ts="1695810100390" s="true" lb="HTTP Request - unit-conversion Page 1" rc="200" rm="OK" tn="Project Test Case 1 1-1" dt="text" by="24807" sby="288" ng="5" na="5">
+  <httpSample t="2424" it="0" lt="2417" ct="2147" ts="1695810100390" s="true" lb="HTTP Request - unit-conversion Page 1-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-1" dt="text" by="403" sby="142" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="154" it="0" lt="152" ct="108" ts="1695810102822" s="true" lb="HTTP Request - unit-conversion Page 1-1" rc="200" rm="OK" tn="Project Test Case 1 1-1" dt="text" by="24404" sby="146" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/unit-conversion/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1099" it="0" lt="983" ct="735" ts="1695810108025" s="true" lb="HTTP Request - Formulas Page 2" rc="200" rm="OK" tn="Project Test Case 1 1-5" dt="text" by="26156" sby="274" ng="5" na="5">
+  <httpSample t="984" it="0" lt="983" ct="735" ts="1695810108025" s="true" lb="HTTP Request - Formulas Page 2-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-5" dt="text" by="396" sby="135" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="115" it="0" lt="114" ct="73" ts="1695810109009" s="true" lb="HTTP Request - Formulas Page 2-1" rc="200" rm="OK" tn="Project Test Case 1 1-5" dt="text" by="25760" sby="139" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1130" it="0" lt="1033" ct="784" ts="1695810108020" s="true" lb="HTTP Request - Formulas Page 2" rc="200" rm="OK" tn="Project Test Case 1 1-1" dt="text" by="26156" sby="274" ng="5" na="5">
+  <httpSample t="1033" it="0" lt="1033" ct="784" ts="1695810108020" s="true" lb="HTTP Request - Formulas Page 2-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-1" dt="text" by="396" sby="135" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="97" it="0" lt="96" ct="63" ts="1695810109053" s="true" lb="HTTP Request - Formulas Page 2-1" rc="200" rm="OK" tn="Project Test Case 1 1-1" dt="text" by="25760" sby="139" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1126" it="0" lt="1028" ct="779" ts="1695810108025" s="true" lb="HTTP Request - Formulas Page 2" rc="200" rm="OK" tn="Project Test Case 1 1-3" dt="text" by="26156" sby="274" ng="5" na="5">
+  <httpSample t="1028" it="0" lt="1028" ct="779" ts="1695810108025" s="true" lb="HTTP Request - Formulas Page 2-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-3" dt="text" by="396" sby="135" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="97" it="0" lt="96" ct="64" ts="1695810109054" s="true" lb="HTTP Request - Formulas Page 2-1" rc="200" rm="OK" tn="Project Test Case 1 1-3" dt="text" by="25760" sby="139" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1126" it="0" lt="1011" ct="761" ts="1695810108028" s="true" lb="HTTP Request - Formulas Page 2" rc="200" rm="OK" tn="Project Test Case 1 1-2" dt="text" by="26156" sby="274" ng="5" na="5">
+  <httpSample t="1011" it="0" lt="1011" ct="761" ts="1695810108028" s="true" lb="HTTP Request - Formulas Page 2-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-2" dt="text" by="396" sby="135" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="111" it="0" lt="110" ct="76" ts="1695810109043" s="true" lb="HTTP Request - Formulas Page 2-1" rc="200" rm="OK" tn="Project Test Case 1 1-2" dt="text" by="25760" sby="139" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1146" it="0" lt="1043" ct="794" ts="1695810108027" s="true" lb="HTTP Request - Formulas Page 2" rc="200" rm="OK" tn="Project Test Case 1 1-4" dt="text" by="26156" sby="274" ng="5" na="5">
+  <httpSample t="1043" it="0" lt="1043" ct="794" ts="1695810108027" s="true" lb="HTTP Request - Formulas Page 2-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-4" dt="text" by="396" sby="135" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="103" it="0" lt="102" ct="66" ts="1695810109070" s="true" lb="HTTP Request - Formulas Page 2-1" rc="200" rm="OK" tn="Project Test Case 1 1-4" dt="text" by="25760" sby="139" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/formulas/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1141" it="0" lt="1003" ct="760" ts="1695810114144" s="true" lb="HTTP Request - Currency-Converter Page 3" rc="200" rm="OK" tn="Project Test Case 1 1-5" dt="text" by="22804" sby="294" ng="5" na="5">
+  <httpSample t="1003" it="0" lt="1003" ct="760" ts="1695810114144" s="true" lb="HTTP Request - Currency-Converter Page 3-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-5" dt="text" by="406" sby="145" ng="5" na="5">
+    <java.net.URL>https://easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="137" it="0" lt="137" ct="112" ts="1695810115148" s="true" lb="HTTP Request - Currency-Converter Page 3-1" rc="200" rm="OK" tn="Project Test Case 1 1-5" dt="text" by="22398" sby="149" ng="5" na="5">
+    <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1150" it="0" lt="1026" ct="781" ts="1695810114153" s="true" lb="HTTP Request - Currency-Converter Page 3" rc="200" rm="OK" tn="Project Test Case 1 1-1" dt="text" by="22804" sby="294" ng="4" na="4">
+  <httpSample t="1026" it="0" lt="1026" ct="781" ts="1695810114153" s="true" lb="HTTP Request - Currency-Converter Page 3-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-1" dt="text" by="406" sby="145" ng="4" na="4">
+    <java.net.URL>https://easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="124" it="0" lt="116" ct="82" ts="1695810115179" s="true" lb="HTTP Request - Currency-Converter Page 3-1" rc="200" rm="OK" tn="Project Test Case 1 1-1" dt="text" by="22398" sby="149" ng="4" na="4">
+    <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1147" it="0" lt="1015" ct="773" ts="1695810114170" s="true" lb="HTTP Request - Currency-Converter Page 3" rc="200" rm="OK" tn="Project Test Case 1 1-3" dt="text" by="22804" sby="294" ng="3" na="3">
+  <httpSample t="1015" it="0" lt="1015" ct="773" ts="1695810114170" s="true" lb="HTTP Request - Currency-Converter Page 3-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-3" dt="text" by="406" sby="145" ng="3" na="3">
+    <java.net.URL>https://easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="132" it="0" lt="132" ct="100" ts="1695810115185" s="true" lb="HTTP Request - Currency-Converter Page 3-1" rc="200" rm="OK" tn="Project Test Case 1 1-3" dt="text" by="22398" sby="149" ng="3" na="3">
+    <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1150" it="0" lt="1035" ct="768" ts="1695810114184" s="true" lb="HTTP Request - Currency-Converter Page 3" rc="200" rm="OK" tn="Project Test Case 1 1-4" dt="text" by="22804" sby="294" ng="2" na="2">
+  <httpSample t="1035" it="0" lt="1035" ct="768" ts="1695810114184" s="true" lb="HTTP Request - Currency-Converter Page 3-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-4" dt="text" by="406" sby="145" ng="2" na="2">
+    <java.net.URL>https://easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="115" it="0" lt="114" ct="78" ts="1695810115219" s="true" lb="HTTP Request - Currency-Converter Page 3-1" rc="200" rm="OK" tn="Project Test Case 1 1-4" dt="text" by="22398" sby="149" ng="2" na="2">
+    <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+</httpSample>
+<httpSample t="1165" it="0" lt="1055" ct="796" ts="1695810114170" s="true" lb="HTTP Request - Currency-Converter Page 3" rc="200" rm="OK" tn="Project Test Case 1 1-2" dt="text" by="22804" sby="294" ng="2" na="2">
+  <httpSample t="1055" it="0" lt="1055" ct="796" ts="1695810114170" s="true" lb="HTTP Request - Currency-Converter Page 3-0" rc="301" rm="Moved Permanently" tn="Project Test Case 1 1-2" dt="text" by="406" sby="145" ng="2" na="2">
+    <java.net.URL>https://easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <httpSample t="110" it="0" lt="110" ct="77" ts="1695810115225" s="true" lb="HTTP Request - Currency-Converter Page 3-1" rc="200" rm="OK" tn="Project Test Case 1 1-2" dt="text" by="22398" sby="149" ng="2" na="2">
+    <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+  </httpSample>
+  <java.net.URL>https://www.easycalculation.com/currency-converter/index.php</java.net.URL>
+</httpSample>
+
+</testResults>
